@@ -167,8 +167,7 @@ uv run python -m app.mcp_agent --trace "https://modelcontextprotocol.io/ の冒�
     "fetch": {
       "command": "uvx",
       "args": ["mcp-server-fetch==2026.11.11", "--no-readability-js"]
-    },
-    "aws": {"url": "https://knowledge-mcp.global.api.aws"}
+    }
   }
 }
 ```
